@@ -35,6 +35,26 @@ Os códigos de 2010–2011, de quando eu era aluno, estão no repositório:
 
 -----
 
+### 🎓 Visualize It: projeto de alunos
+
+O **Visualize It** é um visualizador interativo de algoritmos e estruturas de dados criado por alunos do **2º período de Ciência da Computação da PUC Minas** para apoiar estudantes de Ciência da Computação e Engenharia de Software nas disciplinas de AEDS I e II.
+
+A proposta é transformar conceitos que costumam ser abstratos no quadro, como memória, aritmética de ponteiros, alocação dinâmica e recursão, em uma experiência visual e passo a passo: cada linha de código real em C ou Java é ligada à sua representação na memória, mostrando variáveis, ponteiros, chamadas e complexidade assintótica a cada instrução executada. O site conta ainda com um playground e conteúdo sobre análise de complexidade.
+
+🔗 https://project-visualizeit.vercel.app/
+
+#### 👥 Autores
+
+| Aluno | GitHub | LinkedIn |
+|---|---|---|
+| Ryan Ferreira Barros | [@ferreiraryan](https://github.com/ferreiraryan) | [LinkedIn](https://www.linkedin.com/in/ferryan/) |
+| Fernando Leite Pagani | [@fernandoleitepagani](https://github.com/fernandoleitepagani/) | [LinkedIn](https://www.linkedin.com/in/fernandoleitepagani/) |
+| Pedro Flausino Mendonça | [@PedroFlau](https://github.com/PedroFlau) | [LinkedIn](https://www.linkedin.com/in/pedro-flausino-mendon%C3%A7a-6475783a5/) |
+
+Mais informações na [página Sobre do projeto](https://project-visualizeit.vercel.app/sobre).
+
+-----
+
 ### Sumário:
 - [Aulas em PDF](https://github.com/joaopauloaramuni/algoritmos-e-estruturas-de-dados-i/tree/main/PDF)
 - [Artigos sugeridos](https://github.com/joaopauloaramuni/algoritmos-e-estruturas-de-dados-i/tree/main/ARTIGOS)
@@ -45,6 +65,7 @@ Os códigos de 2010–2011, de quando eu era aluno, estão no repositório:
 - [Maratona de Programação](https://github.com/joaopauloaramuni/algoritmos-e-estruturas-de-dados-i/tree/main/MARATONA)
 - [Site C (v2)](https://sitec-v2.vercel.app/)
 - [Site C (v1, 2011)](https://sitec-v1.vercel.app/)
+- [Visualize It (projeto de alunos)](https://project-visualizeit.vercel.app/)
 
 #### Links úteis:
 
@@ -72,6 +93,7 @@ Os códigos de 2010–2011, de quando eu era aluno, estão no repositório:
 ##### 🧠 Visualização e simulação
 - 🔍 [Python Tutor - C (visualizador de código C passo a passo)](https://pythontutor.com/c.html)
 - 🔍 [VisuAlgo – Animações interativas de algoritmos e estruturas de dados](https://visualgo.net/en)
+- 🎓 [Visualize It – Visualizador interativo de algoritmos, ponteiros e memória, criado por alunos de Ciência da Computação da PUC Minas](https://project-visualizeit.vercel.app/)
 
 ##### 🔧 Compiladores e ferramentas
 - ⚙️ [MinGW-w64 Downloads](https://mingw-w64.org/downloads/)
